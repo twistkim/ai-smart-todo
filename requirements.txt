@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pymysql
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic[email]
+python-multipart
+jinja2
+google-generativeai
+httpx
+requests>=2.31.0
+python-dotenv>=1.0.0
